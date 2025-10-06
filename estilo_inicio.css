@@ -1,0 +1,88 @@
+body {
+  background: linear-gradient(160deg, #1f769b 50%, #061d45 100%);
+  color: #fff6f6; 
+}
+header h1 {
+  background-color: #2226a0; /* Color de fondo del encabezado */
+  padding: 20px; /* Espaciado interno */
+  text-align: center; /* Centra el texto */
+  border-radius: 10px; /* Bordes redondeados */
+}
+header h2 {
+  background-color: #38607a; /* Color de fondo del subencabezado */
+  padding: 10px; /* Espaciado interno */
+  text-align: center; /* Centra el texto */
+  border-radius: 8px; /* Bordes redondeados */
+  margin-top: 10px; /* Espacio encima del subencabezado */
+}
+
+.container {
+  max-width: 960px; /* Ancho máximo para el contenido */
+  margin: 0 auto; /* Centra el contenedor en la página */
+  padding: 20px; /* Espaciado interno */
+}
+
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* 2/3 para la sección, 1/3 para el aside */
+  gap: 20px; /* Espacio entre las columnas */
+}
+section {
+  background-color: #213964; /* Color de fondo de la sección */
+  padding: 15px; /* Espaciado interno */
+ /* Espacio entre los elementos dentro de la sección */
+  border-radius: 8px; /* Bordes redondeados */
+  align-self: center;
+  text-align: center;
+  margin-top: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: center; 
+  align-self: auto;
+  /* Centra los elementos horizontalmente */
+}
+ul {
+  display: flex;
+  
+  text-align: left;
+  list-style: none;
+  padding: 10px;
+  margin: 2;
+}
+li {
+  align-self: auto;
+  list-style: none; /* Elimina los puntos de la lista */
+  background-color: #383838;
+  margin: 0 10px; /* Espacio entre los elementos de la lista */
+  border-radius: 8px; /* Bordes redondeados */
+  padding: 20px
+}
+a {
+  color: #ededed; /* Color del texto de los enlaces */
+  text-decoration: none; /* Elimina el subrayado de los enlaces */
+}
+
+li:hover {
+  background-color: #ceacac; /* Color de fondo al pasar el ratón */
+}
+li:hover a {
+
+  color: #000000; /* Color del texto al pasar el ratón */
+}
+aside {
+  display: grid;
+  background-color: #213964;
+  padding: 15px; /* Espaciado interno */
+  border-radius: 8px; /* Bordes redondeados */
+  align-self: flex-start;
+  text-align: center; 
+  margin-top: 20px;
+  color: #ffffff;/* Alineación automática */
+}
+
+
+
+/* Estilos adicionales para mejorar la legibilidad */
+header, footer { text-align: center; }
